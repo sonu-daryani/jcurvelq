@@ -1,5 +1,24 @@
 # Agent Run Panel
 
+Front-end viewer that replays an AI agent run: tasks, tool calls, partial output and the final result.
+
+**Live demo: [jcurvel-q.vercel.app](https://jcurvel-q.vercel.app)**
+
+[![Tour of Agent Run Panel](docs/screenshots/tour.gif)](https://jcurvel-q.vercel.app)
+
+| Desktop | Mobile |
+| --- | --- |
+| ![Desktop](docs/screenshots/desktop.png) | <img src="docs/screenshots/mobile.png" width="220" alt="Mobile"> |
+
+**Stack:** React 19 · Vite · TypeScript · Tailwind CSS 4
+
+## What it does
+
+- Events come from JSON fixtures and client-side timers; there is no server
+- Three demo modes: success, error and idle (see Demo controls below)
+
+## Details
+
 A front-end-only **agent run viewer**: it replays a chronological stream of events (run lifecycle, tasks, tools, partial output, thoughts, and final result) and renders them as a live-looking panel. Data comes from **JSON fixtures** and **client-side timers**—there is no server, WebSocket, or SSE.
 
 **Stack:** React 19 (hooks), Vite 8, TypeScript, Tailwind CSS 4 (`@tailwindcss/vite`).
